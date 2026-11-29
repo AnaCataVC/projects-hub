@@ -17,7 +17,7 @@
   /* Aliases & Complementary Palette */
   --color-brand-purple: #8b5cf6;
   --color-brand-purple-light: #c49bff;
-  --color-brand-magenta: #ff7889;
+  --color-brand-magenta: #8b5cf6;
   --color-brand-cyan: #2ee6e5;
   --color-pastel-lilac: #cdb4f6;
   --color-pastel-pink: #fbcfe8;
@@ -30,6 +30,11 @@
   html {
     @apply bg-slate-50 dark:bg-slate-900 transition-colors duration-300;
     scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 #f1f5f9;
+  }
+  html.dark {
+    scrollbar-color: #475569 #1e293b;
   }
   body {
     @apply text-slate-800 dark:text-slate-100 antialiased font-sans overflow-x-hidden transition-colors duration-300;
@@ -83,5 +88,15 @@
   /* Ensure flex containers respect no-touch display overrides */
   div.no-touch {
     display: flex !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-in {
+    animation: none;
+    opacity: 1;
   }
 }
