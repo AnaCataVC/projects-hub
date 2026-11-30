@@ -1,7 +1,7 @@
 ---
 title: "One UI Extra Widgets"
-description: "Native suite of fifteen Android home screen widgets styled after Samsung One UI, built in Kotlin with Jetpack Glance, Jetpack Compose, offline astronomical ephemeris, and 5G NR / Wi-Fi 6 telemetry."
-lastUpdated: 2026-11-24
+description: "Native suite of sixteen Android home screen & FlexWindow widgets styled after Samsung One UI, built in Kotlin with Jetpack Glance, Jetpack Compose, offline astronomical ephemeris, and 5G NR / Wi-Fi 6 telemetry."
+lastUpdated: 2026-11-30
 icon: "/project-icons/one-ui-extra-widgets-icon.png"
 githubUrl: "https://github.com/AnaCataVC/one-ui-extra-widgets"
 websiteUrl: "https://one-ui-extra-widgets.ana-catalina.com"
@@ -11,7 +11,7 @@ categories: ["Android", "Mobile", "Widgets", "One UI"]
 type: "mobile"
 status: "In Development"
 problem: "Stock Samsung Galaxy home screen widgets lack specialized tools with authentic One UI styling — such as air quality with lunar phases, offline astrology, interactive retro music players, battery thermal health, and detailed 5G/Wi-Fi metrics — without cloud accounts or battery drain."
-solution: "A modular suite of fifteen Jetpack Glance widgets and Jetpack Compose detail screens built around Samsung One UI design tokens (26dp squircle radii and adaptive day/night translucent surfaces), combining keyless Open-Meteo data, 100% offline astronomical computation, MediaSession bridging, and native network and battery telemetry."
+solution: "A modular suite of sixteen Jetpack Glance widgets (including native Galaxy Z Flip FlexWindow support and a combined weather overview card) and Jetpack Compose detail screens built around Samsung One UI design tokens (26dp squircle radii and adaptive day/night translucent surfaces), combining keyless Open-Meteo data, 100% offline astronomical computation, MediaSession bridging, and native network and battery telemetry."
 learnings:
   - "Jetpack Glance + Custom Canvas: Rendering crisp bitmaps for the lunar phase sphere, interactive iPod Classic Click Wheel, rotating Cassette Walkman reels, stroboscopic Vinyl Turntable platter, and MiniDisc cartridge within RemoteViews constraints."
   - "100% Offline Astronomical Ephemeris: Integrating Astronomy Engine to compute geocentric ecliptic longitudes, lunar transits, and planetary retrograde or shadow states with zero network calls."
@@ -21,7 +21,7 @@ learnings:
 websiteActionText: "Visit Page"
 product:
   tagline: "One UI widgets for your Galaxy"
-  intro: "Fifteen lightweight Android widgets styled for Samsung One UI: weather with AQI, offline astrology, six retro players, and 5G/Wi-Fi 6 telemetry."
+  intro: "Sixteen lightweight Android widgets styled for Samsung One UI: weather overview, offline astrology, six retro players, and 5G/Wi-Fi 6 telemetry."
   features:
     - icon: "CloudSun"
       title: "Weather Pro, AQI & Moon Phase"
@@ -73,14 +73,14 @@ product:
       answer: "No. Weather data comes from the free, keyless Open-Meteo API, and astrology calculations run 100% offline on your device."
     - question: "Which music apps are supported by the retro player widgets?"
       answer: "They sync automatically via Android MediaSession with Spotify, YouTube Music, Apple Music, Samsung Music, Tidal, and most other media players."
-  platforms: ["Android 8.0–16", "Samsung One UI 8.5"]
+  platforms: ["Android 8.0–16", "Samsung One UI 8.5", "Galaxy Z Flip FlexWindow"]
   downloadUrl: "https://github.com/AnaCataVC/one-ui-extra-widgets/releases/latest"
   downloadLabel: "Download APK (Android)"
 ---
 
 ### Samsung One UI-Styled Widget Suite
 
-**One UI Extra Widgets** expands the Android home screen with fifteen widgets crafted around **Samsung One UI** design tokens (`26dp` corner radii, adaptive day/night translucent surfaces, and ergonomic headers), paired with **Jetpack Compose** and **Material 3** detail screens.
+**One UI Extra Widgets** expands the Android home screen and Galaxy Z Flip **FlexWindow** cover screen with sixteen widgets crafted around **Samsung One UI** design tokens (`26dp` corner radii, adaptive day/night translucent surfaces, and ergonomic headers), paired with **Jetpack Compose** and **Material 3** detail screens.
 
 *   **Weather, Solar & Air Quality:** Real-time Open-Meteo forecasts (rain probability, European AQI, PM2.5/PM10, UV index, and night sky) alongside offline lunar phase and solar arc renderers.
 *   **Offline Astrology Engine:** Local ephemeris computation with `Astronomy Engine` for Sun sign, Moon zodiac transit, and retrograde/shadow detection.

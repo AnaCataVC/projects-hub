@@ -1,7 +1,7 @@
 ---
 title: "Meds Reminder"
 description: "100% offline-first native Android mobile application for medication adherence and multi-profile dosage reminders with high-precision alarms."
-lastUpdated: 2026-11-24
+lastUpdated: 2026-11-30
 icon: "/project-icons/meds-reminder-icon.png"
 githubUrl: "https://github.com/AnaCataVC/meds-reminder"
 websiteUrl: "https://meds-reminder.ana-catalina.com"
@@ -11,7 +11,7 @@ categories: ["Mobile", "Health", "Android", "Productivity"]
 type: "mobile"
 status: "Active"
 problem: "Medication forgetfulness across multi-member family profiles and inconsistent alarm reliability on Android due to aggressive battery-saving modes (Doze mode)."
-solution: "A local-first, privacy-respecting Android application featuring multi-profile management, exact alarms that bypass Doze mode, interactive lockscreen popups (`AlarmActivity`) with granular per-medication confirmation, silent pre-alarms with quick actions, per-person alarm suspension, configurable cumulative snooze, clear differentiation between taken and skipped doses with instant reactivation, and a fully deterministic Room-as-single-source-of-truth alarm engine."
+solution: "A local-first, privacy-respecting Android application featuring multi-profile management, exact alarms that bypass Doze mode, interactive lockscreen popups (`AlarmActivity`) with granular per-medication confirmation, silent pre-alarms with quick actions, per-person alarm suspension, configurable cumulative snooze, clear differentiation between taken and skipped doses with instant reactivation or undo confirmation via card button and snackbar, and a fully deterministic Room-as-single-source-of-truth alarm engine."
 learnings:
   - "Atomic Partial Intake Resolution in Scheduled Medication Groups (Room Schema v6): Ephemeral per-medication state tracking in many-to-many cross references (medication_group_cross_ref) enabling granular intake confirmations or skips directly from the fullscreen AlarmActivity without de-synchronizing system schedulers or home screen widgets."
   - "Deterministic Skip vs. Taken State Differentiation with Reactivation (Room Auto-Migration v5): Clean architectural separation of intake statuses using last_skipped_date and instant schedule reactivation, preserving treatment integrity while offering reactive recovery from accidental skips."

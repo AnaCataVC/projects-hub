@@ -2,7 +2,7 @@
 title: "AMI Claude Mods"
 icon: "/project-icons/ami-claude-mods-icon.png"
 description: "Suite de 9 mods modulares, paneles reactivos y function hooks para Claude Desktop y Claude Code CLI con integración opcional con Amiga IA. Incluye orquestación de planes, control de cuota y sesión, medidores discretos, guardas Git/K8s e i18n."
-lastUpdated: 2026-11-26
+lastUpdated: 2026-11-30
 githubUrl: "https://github.com/AnaCataVC/ami-claude-mods"
 websiteUrl: "https://ami-claude-mods.ana-catalina.com"
 isLiveApp: false
@@ -73,7 +73,7 @@ product:
         description: "Dosificador de ritmo semanal (20% por día hábil) con alertas deterministas en barra de estado y advertencias diarias."
         tags: ["session.measure", "Status Bar", "Rate Limiting", "Pacing"]
       - title: "session-share"
-        description: "Medidor en barra de estado que muestra el porcentaje de cuota de 5h y 7d consumido por la sesión principal actual."
+        description: "Medidor compacto (5h·7d) en barra de estado que muestra el porcentaje session/total y glifos de alerta según riesgo."
         tags: ["session.measure", "turn.complete", "Status Bar", "Quota"]
       - title: "undelegated-reads"
         description: "Interruptor de seguridad y medidor silencioso en barra de estado que contabiliza lecturas mecánicas sin invadir el prompt."
@@ -88,8 +88,8 @@ product:
         description: "Aislamiento estricto Cleanroom Doble Ciego para flujos TDD con agentes autónomos y notificaciones localizadas."
         tags: ["tool.call", "Cleanroom TDD", "Amiga IA"]
       - title: "context-guard"
-        description: "Guarda multientorno silenciosa para cuentas GitHub CLI y comandos de Kubernetes en producción."
-        tags: ["git auth", "kubectl", "Guardrails", "Status Bar"]
+        description: "Guarda multientorno silenciosa para cuentas GitHub CLI y comandos de Kubernetes en producción (marcada sin mantenimiento)."
+        tags: ["git auth", "kubectl", "Guardrails", "Legacy"]
   codeSnippets:
     - title: "Instalación Rápida de Mods"
       language: "bash"

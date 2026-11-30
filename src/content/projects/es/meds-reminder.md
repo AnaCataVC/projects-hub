@@ -1,7 +1,7 @@
 ---
 title: "Meds Reminder"
 description: "Aplicación móvil nativa para Android (100% offline-first) para la adherencia médica y recordatorios de dosis multi-perfil con alarmas de alta precisión."
-lastUpdated: 2026-11-24
+lastUpdated: 2026-11-30
 icon: "/project-icons/meds-reminder-icon.png"
 githubUrl: "https://github.com/AnaCataVC/meds-reminder"
 websiteUrl: "https://meds-reminder.ana-catalina.com"
@@ -11,7 +11,7 @@ categories: ["Mobile", "Salud", "Android", "Productividad"]
 type: "mobile"
 status: "Activo"
 problem: "El olvido recurrente de tomas de medicamentos en grupos familiares o multi-perfil, sumado a la falta de fiabilidad de las alarmas en Android debido a modos agresivos de ahorro de batería (Doze mode)."
-solution: "Una aplicación local-first sin nube con soporte multi-perfil y catálogo maestro de fármacos, dotada de alarmas exactas que rompen el modo Doze, popup sobre pantalla bloqueada (`AlarmActivity`) con confirmación granular por medicamento, avisos previos silenciosos con toma rápida, suspensión temporal de alarmas por persona, posposición acumulativa configurable, diferenciación clara entre dosis tomadas y omitidas con reactivación inmediata, y un motor de alarmas completamente determinista con Room como fuente única de verdad."
+solution: "Una aplicación local-first sin nube con soporte multi-perfil y catálogo maestro de fármacos, dotada de alarmas exactas que rompen el modo Doze, popup sobre pantalla bloqueada (`AlarmActivity`) con confirmación granular por medicamento, avisos previos silenciosos con toma rápida, suspensión temporal de alarmas por persona, posposición acumulativa configurable, diferenciación clara entre dosis tomadas y omitidas con reactivación inmediata o deshacer toma desde tarjeta y snackbar, y un motor de alarmas completamente determinista con Room como fuente única de verdad."
 learnings:
   - "Resolución Atómica de Tomas Parciales en Grupos de Medicación (Room Schema v6): Modelado de estado efímero por medicamento en relaciones cruzadas (medication_group_cross_ref) permitiendo confirmaciones o descartes granulares dentro de la misma alarma de pantalla completa sin desincronizar el programador del sistema ni los widgets de inicio."
   - "Diferenciación Determinista de Omisión vs. Toma y Reactivación (Room Auto-Migration v5): Separación formal de estados de dosis mediante last_skipped_date y reactivación instantánea de horarios omitidos, preservando la coherencia del tratamiento sin alterar el cronograma del día."

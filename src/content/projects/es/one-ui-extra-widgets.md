@@ -1,7 +1,7 @@
 ---
 title: "One UI Extra Widgets"
-description: "Suite nativa de quince widgets para pantalla de inicio en Android con estética Samsung One UI, construida en Kotlin con Jetpack Glance, Jetpack Compose, efemérides astronómicas offline y telemetría 5G NR / Wi-Fi 6."
-lastUpdated: 2026-11-24
+description: "Suite nativa de dieciséis widgets para pantalla de inicio y FlexWindow en Android con estética Samsung One UI, construida en Kotlin con Jetpack Glance, Jetpack Compose, efemérides astronómicas offline y telemetría 5G NR / Wi-Fi 6."
+lastUpdated: 2026-11-30
 icon: "/project-icons/one-ui-extra-widgets-icon.png"
 githubUrl: "https://github.com/AnaCataVC/one-ui-extra-widgets"
 websiteUrl: "https://one-ui-extra-widgets.ana-catalina.com"
@@ -11,7 +11,7 @@ categories: ["Android", "Mobile", "Widgets", "One UI"]
 type: "mobile"
 status: "En Desarrollo"
 problem: "La oferta de widgets nativos en teléfonos Samsung Galaxy carece de piezas especializadas con acabado One UI auténtico —como calidad del aire con fase lunar, astrología offline, reproductores retro interactivos, salud térmica de batería y métricas detalladas de red 5G/Wi-Fi— sin depender de cuentas en la nube ni drenar la batería."
-solution: "Una suite modular de quince widgets con Jetpack Glance y pantallas de detalle en Jetpack Compose siguiendo los tokens visuales de Samsung One UI (radios de 26dp y superficies translúcidas adaptativas), combinando Open-Meteo sin clave API, cálculo astronómico 100% offline, puente MediaSession y telemetría de red y batería nativa."
+solution: "Una suite modular de dieciséis widgets con Jetpack Glance (incluyendo soporte nativo para FlexWindow en Galaxy Z Flip y vista combinada de clima) y pantallas de detalle en Jetpack Compose siguiendo los tokens visuales de Samsung One UI (radios de 26dp y superficies translúcidas adaptativas), combinando Open-Meteo sin clave API, cálculo astronómico 100% offline, puente MediaSession y telemetría de red y batería nativa."
 learnings:
   - "Jetpack Glance + Canvas Personalizado: Renderizado de bitmaps de alta nitidez para la esfera de fase lunar, la rueda táctil del iPod Classic, carretes giratorios de Cassette Walkman, plato estroboscópico de tornamesa y cartucho MiniDisc dentro de las restricciones de RemoteViews."
   - "Efemérides Astronómicas 100% Offline: Integración de Astronomy Engine para calcular longitudes eclípticas geocéntricas y detectar tránsitos lunares y planetas retrógrados o en sombra sin llamadas de red."
@@ -21,7 +21,7 @@ learnings:
 websiteActionText: "Ver Página"
 product:
   tagline: "Widgets One UI para tu Galaxy"
-  intro: "Quince widgets ligeros para Android con estética Samsung One UI: clima con AQI, astrología offline, seis reproductores retro y red 5G/Wi-Fi 6."
+  intro: "Dieciséis widgets ligeros para Android con estética Samsung One UI: clima y resumen, astrología offline, seis reproductores retro y red 5G/Wi-Fi 6."
   features:
     - icon: "CloudSun"
       title: "Clima Pro, AQI y Fase Lunar"
@@ -73,14 +73,14 @@ product:
       answer: "No. El widget de clima usa la API abierta de Open-Meteo sin registro, y el de astrología realiza todos los cálculos astronómicos localmente sin internet."
     - question: "¿Con qué aplicaciones de música funcionan los widgets retro?"
       answer: "Se sincronizan automáticamente mediante MediaSession con Spotify, YouTube Music, Apple Music, Samsung Music, Tidal y la mayoría de reproductores Android."
-  platforms: ["Android 8.0–16", "Samsung One UI 8.5"]
+  platforms: ["Android 8.0–16", "Samsung One UI 8.5", "Galaxy Z Flip FlexWindow"]
   downloadUrl: "https://github.com/AnaCataVC/one-ui-extra-widgets/releases/latest"
   downloadLabel: "Descargar APK (Android)"
 ---
 
 ### Suite de Widgets con Estética Samsung One UI
 
-**One UI Extra Widgets** amplía la pantalla de inicio de Android con quince widgets diseñados en torno a los tokens visuales de **Samsung One UI** (esquinas `26dp`, superficies translúcidas adaptativas día/noche y cabeceras ergonómicas) acompañados de pantallas de detalle en **Jetpack Compose** y **Material 3**.
+**One UI Extra Widgets** amplía la pantalla de inicio de Android y la pantalla externa **FlexWindow** del Galaxy Z Flip con dieciséis widgets diseñados en torno a los tokens visuales de **Samsung One UI** (esquinas `26dp`, superficies translúcidas adaptativas día/noche y cabeceras ergonómicas) acompañados de pantallas de detalle en **Jetpack Compose** y **Material 3**.
 
 *   **Clima, Solar y Calidad del Aire:** Datos en tiempo real de Open-Meteo (precipitación, AQI europeo, PM2.5/PM10, UV y cielo nocturno) más fase lunar y arco solar offline.
 *   **Astrología Sin Conexión:** Motor local con `Astronomy Engine` para signo solar, tránsito lunar y detección de planetas retrógrados o en sombra.

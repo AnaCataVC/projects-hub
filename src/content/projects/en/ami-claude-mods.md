@@ -2,7 +2,7 @@
 title: "AMI Claude Mods"
 icon: "/project-icons/ami-claude-mods-icon.png"
 description: "Suite of 9 production-grade modular extensions, reactive UI panels, and function hooks for Claude Desktop and Claude Code CLI with optional Amiga IA integration. Features plan orchestration, quota and session pacing, quiet meters, Git/K8s guards, and i18n."
-lastUpdated: 2026-11-26
+lastUpdated: 2026-11-30
 githubUrl: "https://github.com/AnaCataVC/ami-claude-mods"
 websiteUrl: "https://ami-claude-mods.ana-catalina.com"
 isLiveApp: false
@@ -73,7 +73,7 @@ product:
         description: "Weekly rate limit pacer (20% per weekday target) with status bar indicators and daily threshold warnings."
         tags: ["session.measure", "Status Bar", "Rate Limiting", "Pacing"]
       - title: "session-share"
-        description: "Status bar gauge showing the percentage of consumed 5h and 7d quota spent in the active main session."
+        description: "Compact status bar gauge (5h·7d) displaying session/total% share and risk-based alert glyphs."
         tags: ["session.measure", "turn.complete", "Status Bar", "Quota"]
       - title: "undelegated-reads"
         description: "Real-time quiet status bar gauge and circuit breaker counting consecutive mechanical searches without prompt clutter."
@@ -88,8 +88,8 @@ product:
         description: "Strict Double-Blind Cleanroom isolation for TDD subagents, preventing test data leakage with localized notifications."
         tags: ["tool.call", "Cleanroom TDD", "Amiga IA"]
       - title: "context-guard"
-        description: "Quiet multi-profile guard aligning GitHub CLI accounts with workspaces in the status bar and blocking un-scoped kubectl commands."
-        tags: ["git auth", "kubectl", "Guardrails", "Status Bar"]
+        description: "Quiet multi-profile guard aligning GitHub CLI accounts with workspaces in the status bar and blocking un-scoped kubectl commands (marked unmaintained)."
+        tags: ["git auth", "kubectl", "Guardrails", "Legacy"]
   codeSnippets:
     - title: "Fast Mods Installation"
       language: "bash"
