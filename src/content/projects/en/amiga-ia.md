@@ -1,7 +1,7 @@
 ---
 title: "Amiga IA"
-description: "Comprehensive ecosystem of 13 autonomous subagents, stateless guardrail hooks, and 25 portable declarative skills with selective domain pack installation and strengthened engineering invariants. 100% cross-compatible with Antigravity (Gemini), Claude Code, and OpenAI Codex."
-lastUpdated: 2026-12-01
+description: "Comprehensive ecosystem of 12 autonomous subagents, stateless guardrail hooks, and 24 portable declarative skills with selective domain pack installation and strengthened engineering invariants. 100% cross-compatible with Antigravity (Gemini), Claude Code, and OpenAI Codex."
+lastUpdated: 2026-12-02
 icon: "/project-icons/ami-icon.png"
 githubUrl: "https://github.com/AnaCataVC/amiga-ia"
 websiteUrl: "https://amiga-ia.ana-catalina.com"
@@ -11,7 +11,7 @@ categories: ["AI", "Agents", "Productivity", "Developer Tools"]
 type: "ai"
 status: "Active"
 problem: "Traditional step-by-step imperative instructions break down as codebases scale, alongside heavy recurring token taxes caused by bloated system prompts and repetitive multi-engine context."
-solution: "A unified agentic ecosystem featuring 13 autonomous orchestrating subagents and 25 declarative skills with selective domain pack setup and strengthened engineering invariants, powered by a tri-ecosystem compiler (Antigravity, Claude Code, and OpenAI Codex), delimited block distribution, Double-Blind Cleanroom TDD, and deterministic empirical benchmarks."
+solution: "A unified agentic ecosystem featuring 12 autonomous orchestrating subagents and 24 declarative skills with selective domain pack setup and strengthened engineering invariants, powered by a tri-ecosystem compiler (Antigravity, Claude Code, and OpenAI Codex), delimited block distribution, Double-Blind Cleanroom TDD, and deterministic empirical benchmarks."
 learnings:
   - "Empirical Benchmark Validation (ADR-004, ADR-012): Offline deterministic benchmark suite demonstrating a 44.75% (-2,973 tokens) reduction in context overhead per turn, 0% confirmation bias in Cleanroom TDD, and 100% precision and recall (F1 = 1.00) in repository defect audits."
   - "Idempotent AI Rules Distribution: Designed a delimited block protocol to inject and sync agent directives across codebases without overwriting local configurations or leaving artifacts."
@@ -38,7 +38,7 @@ product:
       text: "Performs baseline security, data consistency, and hook interceptions before pushing to remote."
     - icon: "Package"
       title: "Domain Packs & ami CLI"
-      text: "Activate only what you need: in-tree domain packs ('essential', 'data', 'ui') and runtime extensions ('claude-mods') with instant, 100% offline toggling."
+      text: "Activate only what you need: in-tree domain packs ('essential', 'data', 'ui', 'cleanroom', 'discovery') and runtime extensions ('claude-mods') with per-assistant selection and instant, 100% offline toggling."
     - icon: "Stethoscope"
       title: "Setup Wizard & Diagnostic Doctor"
       text: "The interactive CLI wizard (`ami` or `amiga-ia-setup`) configures full suites or selective domain packs across Antigravity, Claude Code, and OpenAI Codex, with health checks via ami doctor."
@@ -64,7 +64,7 @@ product:
         tags: ["ami-prototype-ui", "ami-audit-ui-consistency", "Interactive Prototypes"]
       - title: "ami-tech-lead"
         description: "Master Tech Lead. Orchestrates project planning, greenfield architecture, and strategy design."
-        tags: ["ami-architect-project", "ami-plan-feature", "ami-stress-test-idea", "ami-design-test-strategy", "ami-debug-issue"]
+        tags: ["ami-architect-project", "ami-plan-feature", "ami-stress-test-idea", "ami-debug-issue"]
       - title: "ami-pr-reviewer"
         description: "Orchestrates structured PR code reviews using parallel subagents for teammates' Pull Requests."
         tags: ["ami-review-peer-pr", "ami-analyze-pr-comments", "ami-review-self-pr"]
@@ -74,9 +74,9 @@ product:
       - title: "ami-repo-auditor"
         description: "Orchestrates modular repository health audits, agent discovery, automation opportunities, and quality checks."
         tags: ["ami-discover-ai-agents", "ami-discover-automations", "ami-scan-tech-debt", "ami-analyze-dependencies", "ami-audit-quality"]
-      - title: "ami-doc-architect"
-        description: "Master documentation orchestrator for repository wikis, context research, and learning extraction."
-        tags: ["ami-manage-docs", "ami-research-context"]
+      - title: "ami-manage-docs"
+        description: "Documentation orchestrator for repository wikis, diff synchronization, and learning extraction."
+        tags: ["ami-research-context", "Docs & ADRs"]
       - title: "ami-release-manager"
         description: "Orchestrates full release lifecycle, semantic version tag calculation, and changelog drafting."
         tags: ["ami-prepare-release"]
@@ -105,14 +105,14 @@ product:
         ami doctor
   faq:
     - question: "How does the ami CLI and Domain Packs work?"
-      answer: "The `ami` CLI (official alias of `amiga-ia-setup`) packages 38 capabilities into declarative packs ('essential', 'data', 'ui') and runtime extensions ('claude-mods'). Activation is instantaneous, 100% offline, and requires zero additional downloads."
+      answer: "The `ami` CLI (official alias of `amiga-ia-setup`) packages 36 capabilities into declarative packs ('essential', 'data', 'ui', 'cleanroom', 'discovery') and runtime extensions ('claude-mods'). Activation is instantaneous, 100% offline, and requires zero additional downloads."
     - question: "Which AI coding assistants are supported?"
       answer: "Amiga IA compiles natively for Google Antigravity (Gemini), Anthropic Claude Code, and OpenAI Codex, translating rules, subagents, and skills into each engine's expected native directory structure."
 ---
 
 ### Technical Architecture & Orchestration
 
-**Amiga IA** elevates AI-assisted software engineering from linear chat prompts to an **autonomous subagent mesh of 13 specialized agents** (`ami-tech-lead`, `ami-repo-auditor`, `ami-change-validator`, etc.) supported by **25 on-demand declarative skills** (including `ami-ship-change`). Each agent operates with bounded tools, declarative skills, and explicit verification gates.
+**Amiga IA** elevates AI-assisted software engineering from linear chat prompts to an **autonomous subagent mesh of 12 specialized agents** (`ami-tech-lead`, `ami-repo-auditor`, `ami-change-validator`, etc.) supported by **24 on-demand declarative skills** (including `ami-ship-change`). Each agent operates with bounded tools, declarative skills, and explicit verification gates.
 
 *   **Universal Adapter & Multi-Engine Portability:** Stateless guardrail injection and portable skill compilation with native cross-compatibility across Antigravity (Gemini), Claude Code, and OpenAI Codex. Features an interactive CLI wizard (`amiga-ia-setup`) with modular domain pack installation and strengthened engineering invariants.
 *   **Delimited Block Protocol:** Idempotent synchronization engine that updates global rules across codebases without overwriting local configurations or leaving residual clutter.
