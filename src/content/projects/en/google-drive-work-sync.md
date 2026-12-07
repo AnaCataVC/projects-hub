@@ -2,7 +2,7 @@
 title: "Google Drive Work Sync"
 icon: "/project-icons/google-drive-work-sync-icon.png"
 description: "Native Windows 11 desktop application (WinUI 3 / .NET 9) that syncs work directories and AI agent context to Google Drive via native Rust engine with BLAKE3 SIMD and Google Apps Script."
-lastUpdated: 2026-11-24
+lastUpdated: 2026-12-07
 githubUrl: "https://github.com/AnaCataVC/google-drive-work-sync"
 isLiveApp: false
 technologies: ["C# 13", ".NET 9", "Rust", "WinUI 3", "Windows App SDK", "BLAKE3 SIMD", "P/Invoke FFI", "Google Apps Script", "xUnit"]
@@ -10,7 +10,7 @@ categories: ["Windows", "Productivity", "Developer Tools", "Automation"]
 type: "desktop"
 status: "Active"
 problem: "Keeping work directories and AI agent context (CLAUDE.md, skills, memory files) synced to Google Drive without a heavyweight sync client, without re-uploading unchanged files, and without accidentally leaking secrets."
-solution: "A WinUI 3 system tray app powered by a native Rust engine (FFI P/Invoke) that uploads only new or modified files to a self-hosted Google Apps Script Web App, using ultra-fast BLAKE3 SIMD hashing and Rayon multithreading before transferring, retrying transient failures with exponential backoff, supporting gitignore-style glob exclusions (`.syncignore`) and safe Restore from Drive, discovering AI agent context recursively while excluding nested repositories and worktrees, and running a three-tiered secret filter."
+solution: "A WinUI 3 system tray app powered by a native Rust engine (FFI P/Invoke) that uploads only new or modified files to a self-hosted Google Apps Script Web App, using ultra-fast BLAKE3 SIMD hashing and Rayon multithreading before transferring, retrying transient failures with exponential backoff, supporting gitignore-style glob exclusions (`.syncignore`) and safe Restore from Drive, discovering AI agent context recursively (with collision-free Drive layout, nested repo backup, and persistent per-file exclusions), and running a three-tiered secret filter."
 learnings:
   - "Batch Uploads & Orphan Reconciliation: Batch packaging for Claude context sync with live progress reporting, busy indicators for scans, and destructive action confirmations when purging duplicates or orphans in Google Drive."
   - "Crash-Safe Hash Index: The sync index is written to a temp file and swapped in atomically, so an interrupted run can never leave it empty."
@@ -19,6 +19,7 @@ learnings:
   - "No Silent Skips: Locked files or unlistable folders are reported as errors instead of counted as 'unchanged', so the 'Up to date' status can always be trusted."
   - "Native Rust Engine via FFI & BLAKE3 SIMD (v1.9.0): Integrated a native Rust cdylib crate with Rayon parallelism and SIMD-accelerated BLAKE3 hashing through a zero-allocation P/Invoke interop bridge, featuring transparent in-place hash index migration without re-uploading."
   - "Glob Exclusions & Safe Restore (v1.10.0): Pruned traversal via `.syncignore` rules and chunked Restore from Drive with atomic writes, path traversal rejection, and Windows Recycle Bin protection on overwrites."
+  - "Collision-Free Layout & Nested Repo Backup (v1.12.0): Derives Drive paths from each Claude file's real location, backs up untracked Claude files inside nested git repositories, and persists per-file exclusions across rediscovery."
 websiteUrl: "https://google-drive-work-sync.ana-catalina.com"
 websiteActionText: "View Page"
 product:
@@ -35,8 +36,8 @@ product:
       title: "Three-Tiered Secret Redaction"
       text: "A filename blacklist (.env, id_rsa), a 64 KB regex scan for token patterns, and a fail-closed MCP configuration sanitizer, all run before a file is staged for upload."
     - icon: "GitBranch"
-      title: "Nested Repo & Worktree Exclusion"
-      text: "A BFS traversal detects git roots — both .git directories and linked worktrees — and skips them, so tracked CLAUDE.md files are never misclassified as untracked scratch notes."
+      title: "Collision-Free Nested Repo Backup"
+      text: "Backs up untracked Claude files even inside nested git repositories, deriving unique Drive paths from their real location and persisting per-file exclusions."
     - icon: "Clock"
       title: "Flexible Scheduler & Tray"
       text: "Configure background sync by weekday and run time, minimize to the system tray, and launch silently at logon."

@@ -6,6 +6,26 @@
       "has": [
         {
           "type": "host",
+          "value": "pr-review-panel.ana-catalina.com"
+        }
+      ],
+      "dest": "/p/pr-review-panel/index.html"
+    },
+    {
+      "src": "^/en/?$",
+      "has": [
+        {
+          "type": "host",
+          "value": "pr-review-panel.ana-catalina.com"
+        }
+      ],
+      "dest": "/p/pr-review-panel/en/index.html"
+    },
+    {
+      "src": "^/$",
+      "has": [
+        {
+          "type": "host",
           "value": "one-ui-extra-widgets.ana-catalina.com"
         }
       ],

@@ -1,7 +1,7 @@
 ---
 title: "Workspace Companion"
 description: "Ultra-lightweight native Windows system tray and Spotlight utility to manage Git Worktrees, decoupled IDE/terminal launchers, and 1-click GitHub CLI switching."
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-07
 icon: "/project-icons/workspace-companion-icon.png"
 githubUrl: "https://github.com/AnaCataVC/workspace-companion"
 websiteUrl: "https://workspace-companion.ana-catalina.com"
@@ -22,6 +22,7 @@ learnings:
   - "Git Worktree Tree Management: Background Porcelain stream parsing with 1-click dock switching and swift GitHub CLI identity profiles."
   - "Ultra-Fast Reactive UI with Svelte 5 (Runes) and Tauri v2 with automatic taskbar anchoring and minimal working set memory."
   - "Batch Worktree Commit Metadata Optimization (v2.6.1): Bulk extraction of commit authors, dates, and subjects across all worktrees in a single git show -s invocation, removing repetitive subprocess overhead and clock-drift race conditions in tests."
+  - "WebView2 Tray Suspension & Unified Ref Queries (v2.7.1): Suspending WebView2 when hidden in the tray, reading local gh hosts.yml directly, and batching scan events per animation frame."
 websiteActionText: "View Page"
 product:
   tagline: "Manage Git worktrees and GitHub accounts"

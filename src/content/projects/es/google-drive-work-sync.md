@@ -2,7 +2,7 @@
 title: "Google Drive Work Sync"
 icon: "/project-icons/google-drive-work-sync-icon.png"
 description: "Aplicación de escritorio nativa para Windows 11 (WinUI 3 / .NET 9) que sincroniza carpetas de trabajo y contexto de agentes IA hacia Google Drive mediante motor nativo Rust con BLAKE3 SIMD y Google Apps Script."
-lastUpdated: 2026-11-24
+lastUpdated: 2026-12-07
 githubUrl: "https://github.com/AnaCataVC/google-drive-work-sync"
 isLiveApp: false
 technologies: ["C# 13", ".NET 9", "Rust", "WinUI 3", "Windows App SDK", "BLAKE3 SIMD", "P/Invoke FFI", "Google Apps Script", "xUnit"]
@@ -10,7 +10,7 @@ categories: ["Windows", "Productividad", "Herramientas de Desarrollador", "Autom
 type: "desktop"
 status: "Activo"
 problem: "Mantener sincronizadas carpetas de trabajo y el contexto de agentes IA (CLAUDE.md, skills, memorias) hacia Google Drive sin depender de clientes de sincronización pesados ni de subir archivos sin cambios reales, evitando además fugas accidentales de secretos."
-solution: "Una app de bandeja del sistema en WinUI 3 con motor nativo en Rust (FFI P/Invoke) que sube solo archivos nuevos o modificados a un Google Apps Script Web App propio, usando hashing ultraveloz BLAKE3 SIMD y Rayon multihilo antes de transferir, con reintentos con backoff exponencial, exclusiones glob estilo gitignore (`.syncignore`), restauración segura desde Drive, descubrimiento recursivo de contexto IA sin repositorios ni worktrees anidados y filtro de secretos en tres capas."
+solution: "Una app de bandeja del sistema en WinUI 3 con motor nativo en Rust (FFI P/Invoke) que sube solo archivos nuevos o modificados a un Google Apps Script Web App propio, usando hashing ultraveloz BLAKE3 SIMD y Rayon multihilo antes de transferir, con reintentos con backoff exponencial, exclusiones glob estilo gitignore (`.syncignore`), restauración segura desde Drive, descubrimiento recursivo de contexto IA (con layout sin colisiones en Drive, respaldo en repositorios anidados y exclusiones persistentes por archivo) y filtro de secretos en tres capas."
 learnings:
   - "Subida en Lotes y Reconciliación de Huérfanos: Empaquetado en lotes para sincronización de contexto de Claude con progreso en vivo, indicadores de escaneo y confirmación de acciones destructivas al limpiar duplicados o huérfanos en Google Drive."
   - "Índice de Hashes a Prueba de Caídas: Escritura del índice de sincronización en un archivo temporal con swap atómico, para que una ejecución interrumpida nunca lo deje vacío."
@@ -19,6 +19,7 @@ learnings:
   - "Sin Omisiones Silenciosas: Archivos bloqueados o carpetas no listables se reportan como error en vez de contarse como 'sin cambios', para que el estado 'Al día' sea siempre confiable."
   - "Motor Nativo Rust vía FFI y BLAKE3 SIMD (v1.9.0): Integración de un motor cdylib en Rust con Rayon y hashing BLAKE3 vectorizado mediante un puente P/Invoke de cero asignaciones, con migración transparente in-place del índice de hashes sin re-subidas a la red."
   - "Exclusiones Glob y Restauración Segura (v1.10.0): Poda de recorrido con reglas `.syncignore` y restauración en lotes desde Drive con escritura atómica, rechazo de path traversal y respaldo previo en la Papelera de Reciclaje de Windows."
+  - "Layout sin Colisiones y Respaldo en Repos Anidados (v1.12.0): Derivación de rutas en Drive desde la ubicación real de cada archivo Claude, respaldo de archivos no trackeados dentro de repositorios git anidados y persistencia de exclusiones individuales entre re-escaneos."
 websiteUrl: "https://google-drive-work-sync.ana-catalina.com"
 websiteActionText: "Ver Página"
 product:
@@ -35,8 +36,8 @@ product:
       title: "Redacción de Secretos en Tres Capas"
       text: "Una lista negra de nombres de archivo (.env, id_rsa), un escaneo regex de 64 KB en busca de patrones de tokens y un sanitizador de configuraciones MCP que falla cerrado, todo antes de que un archivo se prepare para subir."
     - icon: "GitBranch"
-      title: "Exclusión de Repos y Worktrees Anidados"
-      text: "Un recorrido BFS detecta raíces de git — tanto carpetas .git como worktrees vinculados — y los excluye, para que los archivos CLAUDE.md versionados nunca se reclasifiquen como notas sueltas sin trackear."
+      title: "Respaldo en Repos Anidados sin Colisiones"
+      text: "Respalda archivos de Claude no trackeados incluso dentro de repositorios git anidados, derivando rutas únicas en Drive desde su ubicación real y persistiendo exclusiones por archivo."
     - icon: "Clock"
       title: "Programador Flexible y Bandeja del Sistema"
       text: "Configura la sincronización en segundo plano por día y hora, minimiza a la bandeja del sistema y arranca en silencio al iniciar sesión."
