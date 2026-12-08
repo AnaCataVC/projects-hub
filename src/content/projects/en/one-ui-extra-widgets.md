@@ -1,7 +1,7 @@
 ---
 title: "One UI Extra Widgets"
 description: "Native suite of fourteen Android home screen & FlexWindow widgets styled after Samsung One UI, built in Kotlin with Jetpack Glance, Jetpack Compose, offline astronomical ephemeris, and 5G NR / Wi-Fi 6 telemetry."
-lastUpdated: 2026-12-07
+lastUpdated: 2026-12-08
 icon: "/project-icons/one-ui-extra-widgets-icon.png"
 githubUrl: "https://github.com/AnaCataVC/one-ui-extra-widgets"
 websiteUrl: "https://one-ui-extra-widgets.ana-catalina.com"

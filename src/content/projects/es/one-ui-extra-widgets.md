@@ -1,7 +1,7 @@
 ---
 title: "One UI Extra Widgets"
 description: "Suite nativa de catorce widgets para pantalla de inicio y FlexWindow en Android con estética Samsung One UI, construida en Kotlin con Jetpack Glance, Jetpack Compose, efemérides astronómicas offline y telemetría 5G NR / Wi-Fi 6."
-lastUpdated: 2026-12-07
+lastUpdated: 2026-12-08
 icon: "/project-icons/one-ui-extra-widgets-icon.png"
 githubUrl: "https://github.com/AnaCataVC/one-ui-extra-widgets"
 websiteUrl: "https://one-ui-extra-widgets.ana-catalina.com"
