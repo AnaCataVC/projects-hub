@@ -1,7 +1,7 @@
 ---
 title: "PR Review Panel"
 description: "Native Windows system tray application (WPF / .NET 9) that tracks GitHub pull requests waiting on your review or reply in real time."
-lastUpdated: 2026-12-07
+lastUpdated: 2026-12-09
 icon: "/project-icons/pr-review-panel-icon.png"
 githubUrl: "https://github.com/AnaCataVC/pr-review-panel"
 websiteUrl: "https://pr-review-panel.ana-catalina.com"
@@ -36,7 +36,7 @@ product:
       text: "Displays the count of PRs waiting on you right in the system tray icon and sends a native toast notification when a new one arrives."
     - icon: "UserCheck"
       title: "Multi-Account & Org Filtering"
-      text: "Shows the active @login badge in the header and lets you pin an account or filter by organization in settings.json."
+      text: "Shows the active @login badge in the header and lets you pin an account or filter by organization from the settings dialog."
     - icon: "Palette"
       title: "Pastel-Tech Light & Dark"
       text: "Follows your Windows theme automatically or pins light/dark mode from the tray menu, with an optional launch-at-sign-in toggle."
@@ -57,6 +57,6 @@ product:
 **PR Review Panel** brings your GitHub pull request review routine into a lightweight Windows system tray panel:
 
 *   **Four Focused Tabs:** Separates *Your Turn* (Reply, Re-review, Review), *As Reviewer*, *My PRs*, and *Ready to Merge*, with overall review status badges and right-click context actions to copy links or open in GitHub.
-*   **Simple Settings & Sign-In Startup:** Configure account, organization scope, refresh interval (2–240 min), system theme, and Windows sign-in startup directly from the tray menu.
+*   **Simple Settings & Sign-In Startup:** Configure account, organization scope, refresh interval (2–240 min), system theme, and Windows sign-in startup from the settings dialog and tray menu, packaged with an Inno Setup Windows installer.
 
 > **Note**: Full source code, unit tests, and compiled releases are available in the GitHub repository.

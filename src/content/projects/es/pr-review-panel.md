@@ -1,7 +1,7 @@
 ---
 title: "PR Review Panel"
 description: "Aplicación nativa de bandeja del sistema para Windows (WPF / .NET 9) que muestra en tiempo real los Pull Requests de GitHub que esperan tu revisión o respuesta."
-lastUpdated: 2026-12-07
+lastUpdated: 2026-12-09
 icon: "/project-icons/pr-review-panel-icon.png"
 githubUrl: "https://github.com/AnaCataVC/pr-review-panel"
 websiteUrl: "https://pr-review-panel.ana-catalina.com"
@@ -36,7 +36,7 @@ product:
       text: "Muestra en el ícono de la bandeja cuántos PRs esperan por ti y lanza notificaciones nativas cuando aparece un nuevo pendiente."
     - icon: "UserCheck"
       title: "Soporte Multi-Cuenta y Organización"
-      text: "Muestra el usuario @login activo en la cabecera y permite fijar una cuenta o filtrar por organización desde settings.json."
+      text: "Muestra el usuario @login activo en la cabecera y permite fijar cuenta o filtrar por organización desde el diálogo de configuración."
     - icon: "Palette"
       title: "Pastel-Tech Claro y Oscuro"
       text: "Sigue el tema de Windows automáticamente o permite fijar modo claro u oscuro desde el menú de bandeja, con inicio automático opcional."
@@ -57,6 +57,6 @@ product:
 **PR Review Panel** traslada la rutina de revisión de Pull Requests a un panel ligero en la bandeja del sistema de Windows:
 
 *   **Cuatro Vistas Enfocadas:** Separa claramente *Te toca* (Responder, Re-review, Revisar), *Como revisora*, *Mis PRs* y *Listos para mergear*, mostrando el estado global de revisión y menú contextual con clic derecho para copiar enlace o abrir en GitHub.
-*   **Configuración Simple y Arranque con Windows:** Permite elegir cuenta, organización, intervalo de refresco (2 a 240 min), tema del sistema y arranque automático al iniciar sesión desde el menú de bandeja.
+*   **Configuración Simple y Arranque con Windows:** Permite elegir cuenta, organización, intervalo de refresco (2 a 240 min), tema del sistema y arranque automático al iniciar sesión desde el diálogo de configuración y el menú de bandeja, con instalador Inno Setup para Windows.
 
 > **Nota**: Puedes explorar el código fuente, las pruebas unitarias y los binarios compilados en el repositorio de GitHub.

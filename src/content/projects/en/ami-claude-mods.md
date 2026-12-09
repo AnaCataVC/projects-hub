@@ -2,7 +2,7 @@
 title: "AMI Claude Mods"
 icon: "/project-icons/ami-claude-mods-icon.png"
 description: "Suite of 7 production-grade modular extensions, reactive UI panels, and function hooks for Claude Desktop and Claude Code CLI with optional Amiga IA integration. Features plan orchestration, quota and session pacing, quiet meters, Cleanroom guard, and i18n."
-lastUpdated: 2026-12-07
+lastUpdated: 2026-12-09
 githubUrl: "https://github.com/AnaCataVC/ami-claude-mods"
 websiteUrl: "https://ami-claude-mods.ana-catalina.com"
 isLiveApp: false

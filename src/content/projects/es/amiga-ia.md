@@ -1,7 +1,7 @@
 ---
 title: "Amiga IA"
 description: "Ecosistema integral de 12 subagentes autónomos, hooks de seguridad sin estado y 24 skills declarativas portátiles con instalación selectiva por packs de dominio e invariantes de ingeniería reforzadas. 100% compatible con Antigravity (Gemini), Claude Code y OpenAI Codex."
-lastUpdated: 2026-12-02
+lastUpdated: 2026-12-09
 icon: "/project-icons/ami-icon.png"
 githubUrl: "https://github.com/AnaCataVC/amiga-ia"
 websiteUrl: "https://amiga-ia.ana-catalina.com"
@@ -17,7 +17,7 @@ learnings:
   - "Distribución Idempotente de Reglas de IA: Diseño del protocolo de bloques delimitados para inyectar y sincronizar directivas de agentes en proyectos sin sobreescribir configuraciones locales ni generar residuos."
   - "Compuertas de Verificación en Automatización de Releases: Implementación de validaciones en vivo para compilar y comprobar la existencia de binarios y assets antes de publicar releases oficiales."
   - "IA Agéntica vs. Prompts Pasivos: Migrar hacia subagentes autónomos que razonan sobre objetivos globales y coordinan revisiones en paralelo es exponencialmente más resistente y escalable que la ingeniería de prompts tradicional."
-  - "Compilador Semántico Tri-Ecosistema: Traducción automatizada desde Markdown canónico hacia formatos nativos de Anthropic Claude Code (~/.claude/), Google Antigravity (~/.gemini/config/) y OpenAI Codex (~/.agents/ y ~/.codex/)."
+  - "Compilador Semántico Tri-Ecosistema: Traducción automatizada desde Markdown canónico hacia plugins nativos por pack en Claude Code (`amiga-ia` marketplace) y estructuras nativas para Google Antigravity (`~/.gemini/config/`) y OpenAI Codex (`~/.agents/` y `~/.codex/`)."
   - "Inspección de Hooks Zero-Spawn y Concurrencia Git (v5.15.2): Implementación de rutas rápidas en memoria para auditar payloads de herramientas sin invocar subprocesos de disco ni Git, complementado con GIT_OPTIONAL_LOCKS=0 para erradicar bloqueos de index.lock en sesiones concurrentes."
 websiteActionText: "Ver Página"
 product:
@@ -107,7 +107,7 @@ product:
     - question: "¿Cómo funciona la nueva CLI ami y los packs de dominio?"
       answer: "La CLI `ami` (alias oficial de `amiga-ia-setup`) organiza las 36 capacidades en paquetes declarativos ('essential', 'data', 'ui', 'cleanroom', 'discovery') y extensiones runtime ('claude-mods'). La activación o desactivación es instantánea, 100% offline y no requiere descargas adicionales."
     - question: "¿En qué motores de IA puedo usar Amiga IA?"
-      answer: "Amiga IA compila nativamente para Google Antigravity (Gemini), Anthropic Claude Code y OpenAI Codex, adaptando sus reglas, subagentes y skills al formato requerido por cada herramienta."
+      answer: "Amiga IA compila nativamente para Google Antigravity (Gemini), Anthropic Claude Code (mediante plugins nativos por pack y marketplace `amiga-ia`) y OpenAI Codex, adaptando sus reglas, subagentes y skills al formato requerido por cada herramienta."
 ---
 
 ### Arquitectura Técnica y Orquestación
