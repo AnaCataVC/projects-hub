@@ -1,7 +1,7 @@
 ---
 title: "Meds Reminder"
 description: "100% offline-first native Android mobile application for medication adherence and multi-profile dosage reminders with high-precision alarms."
-lastUpdated: 2026-12-07
+lastUpdated: 2026-12-10
 icon: "/project-icons/meds-reminder-icon.png"
 githubUrl: "https://github.com/AnaCataVC/meds-reminder"
 websiteUrl: "https://meds-reminder.ana-catalina.com"
@@ -18,7 +18,7 @@ learnings:
   - "Intake Lifecycle & Cumulative Snooze Management: Calculating snoozes relative to scheduled alarm time with configurable cumulative intervals, reactive cancellation of active snoozes, and Room DB sync when doses are logged early."
   - "Per-Person Alarm Suspension: Implementing temporary notification and alarm suppression per profile without corrupting underlying treatment schedules."
   - "Ensuring sub-second alarm accuracy on Android 14/15/16 using AlarmManager.setAlarmClock() and USE_EXACT_ALARM under healthcare exemption guidelines."
-  - "Decoupled Widget Architecture: Strict isolation of home launcher widget configuration activities and synchronous Room DB state commit to ensure crash-free rasterized RemoteViews previews."
+  - "Decoupled Widget Architecture: Strict isolation of home launcher widget configuration activities (including Samsung Z Flip cover screen support) and synchronous Room DB state commit to ensure crash-free rasterized RemoteViews previews."
   - "Resolving Android 8.0+ notification channel sound immutability by dynamically generating deterministic channels keyed by custom ringtone URI hashes."
 websiteActionText: "View Page"
 product:
