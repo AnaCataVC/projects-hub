@@ -2,7 +2,7 @@
 title: "Smart Calendar Manager"
 icon: "/project-icons/smart-calendar-manager-icon.png"
 description: "Native Windows 11 desktop application (WinUI 3 / .NET 9) that bridges personal and work schedules through secret iCal feeds, blocks availability without OAuth, and automates video meeting preparation."
-lastUpdated: 2026-11-17
+lastUpdated: 2026-12-15
 githubUrl: "https://github.com/AnaCataVC/smart-calendar-manager"
 isLiveApp: false
 technologies: ["C# 13", ".NET 9", "WinUI 3", "Windows App SDK", "CommunityToolkit.Mvvm", "RFC 5545 iCalendar", "Google Apps Script", "xUnit"]
@@ -10,7 +10,7 @@ categories: ["Windows", "Productivity", "Developer Tools", "Automation"]
 type: "desktop"
 status: "Active"
 problem: "Merging a personal and a work calendar when the corporate Workspace blocks third-party OAuth apps, without exposing personal event details on the work calendar and without manually prepping for every video call."
-solution: "A system tray app that reads secret work and personal iCal feeds (RFC 5545) with no OAuth required, generates a Google Apps Script that runs in the work account to block personal availability with full privacy ('🔒 Busy'), detects meetings with a video link to alert and open note-taking tools minutes before, and lets the user schedule app or URI launches by weekday and time with no cron syntax."
+solution: "A system tray app that reads secret work and personal iCal feeds (RFC 5545) with no OAuth required, generates a Google Apps Script that runs in the work account to block personal availability with full privacy ('ðŸ”’ Busy'), detects meetings with a video link to alert and open note-taking tools minutes before, and lets the user schedule app or URI launches by weekday and time with no cron syntax."
 learnings:
   - "Windows 11 Auto-Launch Integration: Native `StartupHelper` registration on user log-in paired with system tray lifecycle management."
   - "First-Party Apps Script Availability Blocking: Generating a script that runs in the work account with the personal feeds embedded, working around Workspace OAuth restrictions without exposing event details."
@@ -28,13 +28,13 @@ product:
       text: "Add one work secret iCal (RFC 5545) feed and any number of personal ones. The agenda merges them by time and tags each event; one failing feed never hides the others."
     - icon: "Lock"
       title: "Private Availability Blocking (Apps Script)"
-      text: "A setup wizard generates a Google Apps Script with your personal feeds embedded. It runs in the work account and creates private \"Busy\" blocks — works even where Workspace blocks third-party OAuth apps. Recurring events are not expanded."
+      text: "A setup wizard generates a Google Apps Script with your personal feeds embedded. It runs in the work account and creates private \"Busy\" blocks â€” works even where Workspace blocks third-party OAuth apps. Recurring events are not expanded."
     - icon: "Video"
       title: "Precision Pre-Meeting Automation"
-      text: "Alerts before qualifying meetings — 5 minutes by default, configurable from 0 to 60 — and opens Granola, scoped to work feeds only or all feeds. Automatically suppresses cancelled, rescheduled, or declined events."
+      text: "Alerts before qualifying meetings â€” 5 minutes by default, configurable from 0 to 60 â€” and opens Granola, scoped to work feeds only or all feeds. Automatically suppresses cancelled, rescheduled, or declined events."
     - icon: "AlarmClock"
       title: "Visual Cron-Style Launcher"
-      text: "Weekday pill selectors, a time picker, and any destination target — executables, custom URI schemes (slack://, spotify://) or web URLs. Zero CPU overhead when idle."
+      text: "Weekday pill selectors, a time picker, and any destination target â€” executables, custom URI schemes (slack://, spotify://) or web URLs. Zero CPU overhead when idle."
     - icon: "MonitorCog"
       title: "Fluent Design & System Tray"
       text: "Native Windows 11 Mica backdrop, modern Fluent cards, and minimize-to-tray with context flyout actions."
@@ -55,9 +55,9 @@ product:
 
 ### Calendar Unification Without OAuth
 
-**Smart Calendar Manager** reads any calendar through **secret iCal feeds (RFC 5545)** — one work feed plus any number of personal ones — with no OAuth flow required, merging them into a daily agenda with video meeting detection (Google Meet, Zoom, Microsoft Teams, Webex).
+**Smart Calendar Manager** reads any calendar through **secret iCal feeds (RFC 5545)** â€” one work feed plus any number of personal ones â€” with no OAuth flow required, merging them into a daily agenda with video meeting detection (Google Meet, Zoom, Microsoft Teams, Webex).
 
-*   **Privacy Blocking via Apps Script:** A setup wizard generates a Google Apps Script with the personal feeds embedded that runs directly in the work account, creating availability blocks ("🔒 Busy") without exposing personal event details.
+*   **Privacy Blocking via Apps Script:** A setup wizard generates a Google Apps Script with the personal feeds embedded that runs directly in the work account, creating availability blocks ("ðŸ”’ Busy") without exposing personal event details.
 *   **Custom iCalendar Engine:** A dependency-free RFC 5545 parser supporting recurrence (RRULE), line folding, and IANA/Windows timezone resolution.
 
 ### Pre-Meeting Automation & Scheduled Launcher

@@ -2,7 +2,7 @@
 title: "AMI Claude Mods"
 icon: "/project-icons/ami-claude-mods-icon.png"
 description: "Suite of 7 production-grade modular extensions, reactive UI panels, and function hooks for Claude Desktop and Claude Code CLI with optional Amiga IA integration. Features plan orchestration, quota and session pacing, quiet meters, Cleanroom guard, and i18n."
-lastUpdated: 2026-12-09
+lastUpdated: 2026-12-15
 githubUrl: "https://github.com/AnaCataVC/ami-claude-mods"
 websiteUrl: "https://ami-claude-mods.ana-catalina.com"
 isLiveApp: false
@@ -67,7 +67,7 @@ product:
         description: "Weekly rate limit pacer (20% per weekday target) with status bar indicators and daily threshold warnings."
         tags: ["session.measure", "Status Bar", "Rate Limiting", "Pacing"]
       - title: "session-share"
-        description: "Compact status bar gauge (5h·7d) displaying session/total% share and risk-based alert glyphs."
+        description: "Compact status bar gauge (5hÂ·7d) displaying session/total% share and risk-based alert glyphs."
         tags: ["session.measure", "turn.complete", "Status Bar", "Quota"]
       - title: "undelegated-reads"
         description: "Real-time quiet status bar gauge and circuit breaker counting consecutive mechanical searches without prompt clutter."
@@ -115,7 +115,7 @@ product:
 *   **Weekly Quota Rate-Pacing (`quota-pace`):** Status bar gauge that models optimal consumption pace (20% per workday) against 7-day token limits, alerting once daily when exceeding the day's pacing target.
 *   **Session Quota Attribution (`session-share`):** Status bar indicator tracking what percentage of your consumed 5-hour and 7-day quota was spent in the current main session, excluding nested or parallel sessions.
 *   **Context Efficiency & Quiet Status Meter (`undelegated-reads`):** Quiet status bar gauge and circuit breaker monitoring consecutive mechanical searches (`Read`, `Grep`, `Glob`) on the primary thread without cluttering the prompt with banners, alerting only upon reaching warning thresholds (7/10) to enforce subagent exploration delegation.
-*   **Inter-Agent Messaging Inbox with Hotkeys (`child-sessions`):** Non-blocking banner rendered above the prompt that tracks and prioritizes blocking questions or notifications from concurrent background subagents, equipped with numeric hotkeys (`1`–`3`) to reply, view, or dismiss instantly.
+*   **Inter-Agent Messaging Inbox with Hotkeys (`child-sessions`):** Non-blocking banner rendered above the prompt that tracks and prioritizes blocking questions or notifications from concurrent background subagents, equipped with numeric hotkeys (`1`â€“`3`) to reply, view, or dismiss instantly.
 *   **Double-Blind Cleanroom Isolation (`cleanroom-guard`):** TDD guardrail that strictly blocks test-generating subagents from reading implementation source code (and vice versa), eradicating confirmation bias with localized notifications and strict contractual audit trails.
 
 ### Dual-Host Interoperability Architecture & Modular Learnings Catalog

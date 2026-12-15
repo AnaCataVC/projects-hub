@@ -2,7 +2,7 @@
 title: "System Core Monitor"
 icon: "/project-icons/system-core-monitor-icon.png"
 description: "Visual, lightweight HUD system telemetry dashboard and performance control suite for Windows built in native C# (.NET WPF/XAML) in a standalone 585 KB executable with zero external dependencies."
-lastUpdated: 2026-11-26
+lastUpdated: 2026-12-15
 githubUrl: "https://github.com/AnaCataVC/system-core-monitor"
 websiteUrl: "https://system-core-monitor.ana-catalina.com"
 isLiveApp: false
@@ -48,7 +48,7 @@ product:
       title: "GPU & NPU Hardware Accelerators"
       text: "DirectX DXGI graphics hardware discovery and neural processing unit (NPU) accelerator probing via native SetupAPI calls."
     - icon: "ScanEye"
-      title: "360° Inspector & PID Reuse Guard"
+      title: "360Â° Inspector & PID Reuse Guard"
       text: "Two-phase graceful close (WM_CLOSE), reverse topological tree termination, and Windows PID recycling safeguards."
     - icon: "LayoutGrid"
       title: "Bento Visual Ergonomics"
@@ -59,22 +59,22 @@ product:
   catalog:
     title: "Action Buttons & Native Control Matrix"
     items:
-      - title: "🚀 Turbo Mode"
+      - title: "ðŸš€ Turbo Mode"
         description: "Instantly switches to High Performance power plan (unparking CPU cores) and aggressively purges idle RAM working sets."
         tags: ["PowrProf.dll", "EmptyWorkingSet"]
-      - title: "🌐 Flush DNS"
+      - title: "ðŸŒ Flush DNS"
         description: "Directly resets the Windows DNS resolver cache in 0.01 ms to resolve networking glitches and unreachable web pages."
         tags: ["dnsapi.dll", "DnsFlushResolverCache"]
-      - title: "🧹 Clean Temp Storage"
+      - title: "ðŸ§¹ Clean Temp Storage"
         description: "Safely clears cache files in %TEMP%, Windows\\Temp, and WinSxS (>24h). Isolated against NTFS Junctions with dual-timestamp safety gate."
         tags: ["Multizone SafeTempCleaner"]
-      - title: "🗄️ AI Transcripts"
+      - title: "ðŸ—„ï¸ AI Transcripts"
         description: "Scans and safely reclaims hundreds of megabytes of stale Claude Code and Gemini session histories while protecting active sessions."
         tags: ["AiTranscriptCleaner", "Retention"]
-      - title: "⏸️ Suspend & Resume"
+      - title: "â¸ï¸ Suspend & Resume"
         description: "Freezes runaway background tasks dropping CPU to 0% without closing windows, with instant resume capability."
         tags: ["ntdll.dll", "NtSuspendProcess"]
-      - title: "⚡ Process Rescue"
+      - title: "âš¡ Process Rescue"
         description: "Detects unresponsive applications (IsResponding == false) with graceful close requests and safe termination of orphan subprocesses."
         tags: ["Graceful Close", "Tree Terminate"]
   screenshots:

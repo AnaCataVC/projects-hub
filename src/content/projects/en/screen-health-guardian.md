@@ -2,7 +2,7 @@
 title: "Screen Health Guardian"
 icon: "/project-icons/screen-health-guardian-icon.png"
 description: "High-performance, ultra-lightweight native Windows desktop application designed to promote ocular and postural wellness with multi-monitor reminder support."
-lastUpdated: 2026-11-17
+lastUpdated: 2026-12-15
 githubUrl: "https://github.com/AnaCataVC/screen-health-guardian"
 websiteUrl: "https://screen-health-guardian.ana-catalina.com"
 isLiveApp: false
@@ -11,12 +11,12 @@ categories: ["Health", "Windows", "Productivity"]
 type: "desktop"
 status: "Active"
 problem: "Digital eye strain and postural fatigue caused by prolonged screen time, combined with packaging challenges in Python (PyInstaller) that caused heuristic antivirus false positives, high background RAM consumption (~50 MB), and lack of multi-monitor coverage."
-solution: "A high-performance native Windows desktop application built with C# and .NET 9 featuring hardware-accelerated WPF overlays, residing silently in the system tray (12–16 MB RAM, <0.1% CPU) while detecting user activity via Win32 GetLastInputInfo to project configurable multi-monitor overlays for 20-20-20 eye rests, posture checks, and habit compliance analytics with 6-month retention."
+solution: "A high-performance native Windows desktop application built with C# and .NET 9 featuring hardware-accelerated WPF overlays, residing silently in the system tray (12â€“16 MB RAM, <0.1% CPU) while detecting user activity via Win32 GetLastInputInfo to project configurable multi-monitor overlays for 20-20-20 eye rests, posture checks, and habit compliance analytics with 6-month retention."
 learnings:
   - "Multi-Monitor Overlay Projection: Synchronized and configurable projection of translucent alert windows across all active displays with independent mixed-DPI scaling."
   - "Compliance Tracking & 6-Month Rolling Window: Engineered StatsService with atomic aggregation of respected, snoozed, and skipped breaks, preventing artificial resets and displaying stacked ratio bars in segmented settings."
-  - "Architectural Evolution (Python ➡️ C# / .NET): Eliminated antivirus false positives in Windows Defender by replacing PyInstaller bootloaders with native Portable Executable (PE) binaries via .NET 9."
-  - "Resource Optimization for 24/7 Daemons: Decreased background working set memory footprint from ~50 MB to 12–16 MB and sustained idle CPU usage below 0.1% using native DispatcherTimer loops without GIL overhead."
+  - "Architectural Evolution (Python âž¡ï¸ C# / .NET): Eliminated antivirus false positives in Windows Defender by replacing PyInstaller bootloaders with native Portable Executable (PE) binaries via .NET 9."
+  - "Resource Optimization for 24/7 Daemons: Decreased background working set memory footprint from ~50 MB to 12â€“16 MB and sustained idle CPU usage below 0.1% using native DispatcherTimer loops without GIL overhead."
   - "Native OS Integration & Concurrency: Replaced fragile TCP socket single-instance locking with a robust Win32 System.Threading.Mutex and decoupled background system tray lifecycle via H.NotifyIcon.Wpf."
 websiteActionText: "Visit Website"
 product:
@@ -40,7 +40,7 @@ product:
       text: "Redesigned settings window with segmented tabs to configure reminder intervals, sounds, auto-start with Windows, and adherence metrics."
   faq:
     - question: "Does it use much RAM or CPU while running in the background?"
-      answer: "No. Built natively in .NET 9, it sits quietly in the system tray using only 12–16 MB of RAM and less than 0.1% CPU."
+      answer: "No. Built natively in .NET 9, it sits quietly in the system tray using only 12â€“16 MB of RAM and less than 0.1% CPU."
     - question: "What happens when I step away from my desk?"
       answer: "It detects keyboard and mouse inactivity via Win32 and pauses all timers automatically so you aren't interrupted the moment you return."
     - question: "Does it work across multiple monitors?"
@@ -54,13 +54,13 @@ product:
 
 **Screen Health Guardian** was re-architected in native C# and .NET 9, replacing a legacy Python/PyInstaller prototype to eliminate antivirus heuristics and minimize system overhead:
 
-*   **Ultra-Lightweight System Tray Daemon:** Runs continuously in the background with a minimal footprint of **12–16 MB RAM** and less than **0.1% CPU**, leveraging `H.NotifyIcon.Wpf` and a native Win32 single-instance mutex.
+*   **Ultra-Lightweight System Tray Daemon:** Runs continuously in the background with a minimal footprint of **12â€“16 MB RAM** and less than **0.1% CPU**, leveraging `H.NotifyIcon.Wpf` and a native Win32 single-instance mutex.
 *   **User Inactivity Detection via Win32:** P/Invoke interop calling `GetLastInputInfo` to automatically pause timers when the user leaves the workstation, tracking only true active ocular exposure.
 
 ### Multi-Monitor DWM Composition & Compliance Tracking
 
 *   **GPU-Accelerated Translucent Overlays:** Synchronized visual reminder overlays projected across all active displays via `Screen.AllScreens`, seamlessly handling mixed-DPI scaling and dynamic monitor reconnection events.
 *   **Habit Compliance Analytics & 6-Month Rolling Retention:** Automated tracking of respected, snoozed, and skipped breaks via `StatsService`, presenting weekly vs. historical adherence ratios in stacked progress bars within redesigned segmented settings.
-*   **Architectural Evolution Python → C#/.NET:** Migration from a PyInstaller prototype completely eliminated Windows Defender false positives, reduced RAM footprint from ~50 MB to 12–16 MB, and removed GIL contention in high-frequency timer loops.
+*   **Architectural Evolution Python â†’ C#/.NET:** Migration from a PyInstaller prototype completely eliminated Windows Defender false positives, reduced RAM footprint from ~50 MB to 12â€“16 MB, and removed GIL contention in high-frequency timer loops.
 
 > **Note**: You can download the pre-compiled standalone `.exe` installer or self-contained binary directly from the GitHub Releases section.
