@@ -57,6 +57,6 @@ product:
 **PR Review Panel** brings your GitHub pull request review routine into a lightweight Windows system tray panel:
 
 *   **Four Focused Tabs:** Separates *Your Turn* (Reply, Re-review, Review), *As Reviewer*, *My PRs*, and *Ready to Merge*, with overall review status badges and right-click context actions to copy links or open in GitHub.
-*   **Simple Settings & Sign-In Startup:** Configure account, organization scope, refresh interval (2â€“240 min), system theme, and Windows sign-in startup from the settings dialog and tray menu, packaged with an Inno Setup Windows installer.
+*   **Simple Settings & Sign-In Startup:** Configure account, organization scope, refresh interval (2–240 min), system theme, and Windows sign-in startup from the settings dialog and tray menu, packaged with an Inno Setup Windows installer.
 
 > **Note**: Full source code, unit tests, and compiled releases are available in the GitHub repository.

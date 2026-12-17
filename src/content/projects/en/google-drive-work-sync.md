@@ -28,7 +28,7 @@ product:
   features:
     - icon: "ScanLine"
       title: "Metadata Fast-Path + BLAKE3 SIMD"
-      text: "Checks modification timestamp and byte size first, computing a vector-accelerated BLAKE3 hash via native Rust engine only when metadata suggests real changes â€” unchanged files are never re-uploaded."
+      text: "Checks modification timestamp and byte size first, computing a vector-accelerated BLAKE3 hash via native Rust engine only when metadata suggests real changes — unchanged files are never re-uploaded."
     - icon: "FolderTree"
       title: "AI Agent Context Discovery"
       text: "Breadth-first scans (levels 1-6) find CLAUDE.md files, agent skills, subagent prompts, memory files, hooks, and mods (~/.claude/mods/) across your workspaces automatically."
