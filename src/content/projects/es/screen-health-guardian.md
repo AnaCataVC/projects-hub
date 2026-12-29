@@ -18,7 +18,7 @@ learnings:
   - "Evolución Arquitectónica (Python ➡️ C# / .NET): Eliminación total de falsos positivos en Windows Defender al reemplazar PyInstaller con ejecutables nativos compilados en .NET 9."
   - "Optimización de Recursos en Daemons Residentes: Reducción del uso continuo de RAM de ~50 MB a solo 12–16 MB y reducción del consumo de CPU por debajo del 0.1% mediante DispatcherTimer nativo sin contención de GIL."
   - "Integración Nativa con el Sistema Operativo: Sustitución de locks por sockets TCP por un System.Threading.Mutex nativo de Win32 y desacoplamiento del System Tray mediante H.NotifyIcon.Wpf."
-websiteActionText: "Visitar Sitio"
+websiteActionText: "Ver Página"
 product:
   tagline: "Cuida tu vista y postura frente al PC"
   intro: "Te avisa cuándo descansar la vista o estirarte en el PC, contando solo cuando usas el teclado o el mouse y pausándose si te alejas."

@@ -18,7 +18,7 @@ learnings:
   - "Widgets Interactivos con Jetpack Glance: Widgets de inicio para visualizar y completar tareas prioritarias en 1 toque directo desde el launcher, con filtros de recurrencia y widget dedicado a tareas postergadas antiguas."
   - "Celebración de Tareas Antiguas y Motor Canvas: Modal de celebración con motor de confetti ligero y umbrales configurables de envejecimiento para incentivar el cierre de tareas postergadas."
   - "Disciplina de Alcance: Se dio de baja el cliente de escritorio en Java/Swing y su protocolo de sincronización LAN (servidor HTTP embebido, emparejamiento HMAC-SHA256) para enfocar el código exclusivamente en Android nativo, eliminando más de 2.400 líneas sin uso."
-websiteActionText: "Descargar App"
+websiteActionText: "Ver Página"
 product:
   tagline: "Enfócate en lo importante, una tarea a la vez"
   intro: "Te ayuda a elegir tu prioridad del día y sincroniza tu teléfono con tu tablet de forma directa, sin cuentas, nube ni distracciones."

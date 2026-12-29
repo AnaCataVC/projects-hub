@@ -23,7 +23,7 @@ learnings:
   - "Ultra-Fast Reactive UI with Svelte 5 (Runes) and Tauri v2 with automatic taskbar anchoring and minimal working set memory."
   - "Batch Worktree Commit Metadata Optimization (v2.6.1): Bulk extraction of commit authors, dates, and subjects across all worktrees in a single git show -s invocation, removing repetitive subprocess overhead and clock-drift race conditions in tests."
   - "WebView2 Tray Suspension & Unified Ref Queries (v2.7.1): Suspending WebView2 when hidden in the tray, reading local gh hosts.yml directly, and batching scan events per animation frame."
-websiteActionText: "View Page"
+websiteActionText: "Visit Page"
 product:
   tagline: "Manage Git worktrees and GitHub accounts"
   intro: "A handy system tray panel to jump between branches using Git worktrees, clean up project folders, and switch GitHub accounts without terminal friction."

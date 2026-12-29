@@ -21,7 +21,7 @@ learnings:
   - "Glob Exclusions & Safe Restore (v1.10.0): Pruned traversal via `.syncignore` rules and chunked Restore from Drive with atomic writes, path traversal rejection, and Windows Recycle Bin protection on overwrites."
   - "Collision-Free Layout & Nested Repo Backup (v1.12.0): Derives Drive paths from each Claude file's real location, backs up untracked Claude files inside nested git repositories, and persists per-file exclusions across rediscovery."
 websiteUrl: "https://google-drive-work-sync.ana-catalina.com"
-websiteActionText: "View Page"
+websiteActionText: "Visit Page"
 product:
   tagline: "Back up work and AI sessions to Drive"
   intro: "A quiet tray app that syncs your changes to Drive, respects upload quotas, and strips private keys before anything leaves your computer."

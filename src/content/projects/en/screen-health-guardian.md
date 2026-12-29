@@ -18,7 +18,7 @@ learnings:
   - "Architectural Evolution (Python ➡️ C# / .NET): Eliminated antivirus false positives in Windows Defender by replacing PyInstaller bootloaders with native Portable Executable (PE) binaries via .NET 9."
   - "Resource Optimization for 24/7 Daemons: Decreased background working set memory footprint from ~50 MB to 12–16 MB and sustained idle CPU usage below 0.1% using native DispatcherTimer loops without GIL overhead."
   - "Native OS Integration & Concurrency: Replaced fragile TCP socket single-instance locking with a robust Win32 System.Threading.Mutex and decoupled background system tray lifecycle via H.NotifyIcon.Wpf."
-websiteActionText: "Visit Website"
+websiteActionText: "Visit Page"
 product:
   tagline: "Gentle eye and posture breaks on PC"
   intro: "Sends quiet reminders to rest your eyes or check your posture, counting only active keyboard or mouse time and pausing when you step away."

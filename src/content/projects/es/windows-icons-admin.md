@@ -20,7 +20,7 @@ learnings:
   - "Desacoplamiento Estricto con Cleanroom TDD: La capa WindowsIconsAdmin.Core se diseñó con cero dependencias de UI o APIs de Windows, congelando contratos formales y validando mediante pruebas unitarias independientes timeouts de expresiones regulares, concurrencia en disco, codificación binaria y asociaciones de registro del shell."
   - "Modos de Almacenamiento Central y Portátil: Soporte dual para almacenar iconos en un repositorio protegido en %LOCALAPPDATA% (manteniendo limpias las carpetas de usuario) o de forma portátil dentro del propio directorio para conservar los iconos en discos extraíbles o unidades compartidas."
   - "Pipeline Masivo de Iconos de Apps y Accesos Directos (v1.1.0 / ADR-0004): Descubrimiento automático de aplicaciones instaladas, motor de estilizado determinista con previsualización en vivo e inyección atómica en accesos directos del shell sin requerir elevación UAC."
-websiteActionText: "Visitar Sitio"
+websiteActionText: "Ver Página"
 product:
   tagline: "Orden y estilo para tus carpetas en Windows"
   intro: "Personaliza los iconos de tus carpetas con interfaz Fluent nativa, reglas automáticas y conversión de imágenes a ICO sin reiniciar el Explorador."

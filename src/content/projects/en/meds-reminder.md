@@ -20,7 +20,7 @@ learnings:
   - "Ensuring sub-second alarm accuracy on Android 14/15/16 using AlarmManager.setAlarmClock() and USE_EXACT_ALARM under healthcare exemption guidelines."
   - "Decoupled Widget Architecture: Strict isolation of home launcher widget configuration activities (including Samsung Z Flip cover screen support) and synchronous Room DB state commit to ensure crash-free rasterized RemoteViews previews."
   - "Resolving Android 8.0+ notification channel sound immutability by dynamically generating deterministic channels keyed by custom ringtone URI hashes."
-websiteActionText: "View Page"
+websiteActionText: "Visit Page"
 product:
   tagline: "Keep your medications on track, stress-free"
   intro: "Manage doses for yourself and your family with gentle pre-alerts, reliable lockscreen alarms, and full privacy with all health data stored on your phone."

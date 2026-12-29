@@ -18,7 +18,7 @@ learnings:
   - "Interactive Android Widgets: Home screen widgets built with Jetpack Glance supporting dynamic sizing, 1-tap task completion from the launcher, recurrence filters, and a dedicated oldest deferred task widget."
   - "Celebration Modal & Lightweight Canvas: Confetti celebration engine with configurable task-aging thresholds to gamify and encourage completing long-deferred tasks."
   - "Scope Discipline: Deprecated the Java/Swing desktop companion and its LAN sync protocol (embedded HTTP server, HMAC-SHA256 pairing) to refocus the codebase exclusively on native Android, removing over 2,400 lines of unused code."
-websiteActionText: "Download App"
+websiteActionText: "Visit Page"
 product:
   tagline: "Focus on what matters, one task at a time"
   intro: "Helps you choose your top priority for the day and syncs directly between your phone and tablet — no accounts, cloud, or distractions."

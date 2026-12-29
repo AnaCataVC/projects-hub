@@ -21,7 +21,7 @@ learnings:
   - "Hardened Multizone Cleaner: Safe cleanup of obsolete temporary files protected by NTFS Junction isolation and dual timestamp validation."
   - "Usability & Full ES/EN Localization (v3.8.0): Complete bilingual coverage across chrome, views, and process details, dashboard snapshot export, search filters, safety confirmations, and window/startup toggles."
   - "Storage, Docker/WSL & ModernDialog (v3.9.1): Enriched storage view with KPI strip, on-demand FolderSizeScanner (top-10 breakdown), Docker prune and PowerShell 7+ VHDX compaction actions, and theme-aware borderless ModernDialog."
-websiteActionText: "Visit Website"
+websiteActionText: "Visit Page"
 product:
   tagline: "Real-time pulse on your PC and AI sessions"
   intro: "Track CPU and memory usage, keep tabs on background Claude and Gemini sessions, and clean up temporary files or stuck tasks from one fast, lightweight app."

@@ -21,7 +21,7 @@ learnings:
   - "Limpiador Seguro Multizona: Purga higiénica de archivos temporales del sistema protegida contra enlaces simbólicos (NTFS Junctions) y validación de marcas temporales duales."
   - "Usabilidad y Localización ES/EN (v3.8.0): Cobertura bilingüe completa en vistas y detalles de procesos, exportación de snapshots del dashboard, filtros de búsqueda, confirmaciones de seguridad y ajustes de inicio/ventana."
   - "Almacenamiento, Docker/WSL y ModernDialog (v3.9.1): Vista de almacenamiento con KPIs, FolderSizeScanner bajo demanda (top-10), acciones de Docker prune y compactación VHDX con PowerShell 7+, y diálogos sin bordes adaptados al tema."
-websiteActionText: "Visitar Sitio"
+websiteActionText: "Ver Página"
 product:
   tagline: "El pulso de tu PC y sesiones IA al instante"
   intro: "Revisa el uso de CPU y memoria, supervisa tus sesiones de Claude y Gemini, y limpia archivos temporales o tareas colgadas desde una app rápida y ligera."

@@ -5,6 +5,7 @@ lastUpdated: 2026-11-17
 icon: "/project-icons/shopping-list-helper-icon.png"
 githubUrl: "https://github.com/AnaCataVC/shopping-list-helper"
 websiteUrl: "https://shopping-list-helper.ana-catalina.com"
+websiteActionText: "Ver Página"
 isLiveApp: false
 technologies: ["Kotlin", "Jetpack Compose", "Material Design 3", "Room Database"]
 categories: ["Mobile", "Productividad", "Android", "Hogar"]

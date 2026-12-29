@@ -18,7 +18,7 @@ learnings:
   - "Per-Feed Fault Tolerance: The agenda merges multiple iCal feeds, and one failing feed never hides the others."
   - "Visual Cron Launcher with Bitmasks: Weekday selection via `DayOfWeekFlags` evaluated through `System.Threading.Timer` with zero CPU overhead when idle."
 websiteUrl: "https://smart-calendar-manager.ana-catalina.com"
-websiteActionText: "View Page"
+websiteActionText: "Visit Page"
 product:
   tagline: "Sync work and personal calendars"
   intro: "Block personal time on your work calendar so you aren't double-booked, view all meetings in one place, and prep calls without sharing private details."

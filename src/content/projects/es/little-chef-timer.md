@@ -5,6 +5,7 @@ lastUpdated: 2026-11-17
 icon: "/project-icons/little-chef-timer-icon.png"
 githubUrl: "https://github.com/AnaCataVC/little-chef-timer"
 websiteUrl: "https://little-chef-timer.ana-catalina.com"
+websiteActionText: "Ver Página"
 isLiveApp: false
 technologies: ["Kotlin", "Jetpack Compose", "Material Design 3", "SharedPreferences", "AlarmManager", "Storage Access Framework"]
 categories: ["Mobile", "Cocina", "Android", "Productividad"]

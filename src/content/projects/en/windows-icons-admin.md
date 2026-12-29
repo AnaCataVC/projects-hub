@@ -20,7 +20,7 @@ learnings:
   - "Cleanroom TDD Architectural Decoupling: WindowsIconsAdmin.Core was engineered with zero dependencies on UI or platform APIs, enforcing frozen interface contracts and air-gapped unit tests covering ReDoS timeouts, thread-safe undo transactions, multi-resolution binary encoding, and registry shell associations."
   - "Dual Storage Modality: Architecture supporting both Centralized icon storage in %LOCALAPPDATA% (clean folders without loose assets) and Portable mode directly inside the customized directory (preserving icons across network shares and removable drives)."
   - "Bulk App Icon & Shortcut Pipeline (v1.1.0 / ADR-0004): Automatic discovery of installed applications, deterministic styling engine with live preview, and atomic shortcut icon injection without requiring UAC elevation."
-websiteActionText: "Visit Website"
+websiteActionText: "Visit Page"
 product:
   tagline: "Order and style for your Windows folders"
   intro: "Customize and organize folder icons with a native Fluent UI, automated matching rules, and instant image-to-ICO conversion without restarting Explorer."
