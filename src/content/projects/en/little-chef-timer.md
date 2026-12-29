@@ -1,7 +1,7 @@
 ---
 title: "Little Chef Timer"
 description: "100% offline Android kitchen timer with exact alarms that fire even when the phone is locked, in Doze mode, or after the app has been killed by the system."
-lastUpdated: 2026-11-17
+lastUpdated: 2026-12-28
 icon: "/project-icons/little-chef-timer-icon.png"
 githubUrl: "https://github.com/AnaCataVC/little-chef-timer"
 websiteUrl: "https://little-chef-timer.ana-catalina.com"
@@ -18,6 +18,7 @@ learnings:
   - "Exact alarms with dedicated permissions and fallback resilience: Declaring USE_EXACT_ALARM and SCHEDULE_EXACT_ALARM paired with runtime checks and SecurityException fallback handling to fire punctually even in Doze mode."
   - "Reactive UI without polling: a SharedPreferences.OnSharedPreferenceChangeListener wired to a Compose DisposableEffect updates the UI only when state changes, with no periodic disk reads."
   - "Per-sound notification channels: since a channel's sound is immutable once created, each chosen ringtone gets its own channel (alarm_<hash>), with older ones deleted."
+  - "In-App Update Checker & Refreshed Icon (v0.2.0): GitHub Releases update checker dialog with documented privacy note and refreshed kawaii pastel app icon."
 product:
   tagline: "The kitchen timer that never forgets"
   intro: "Save your recipes with their exact cook time and let the alarm fire on schedule, even if the phone is locked or the app is closed."

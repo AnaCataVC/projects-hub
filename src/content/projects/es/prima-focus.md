@@ -1,7 +1,7 @@
 ---
 title: "Prima Focus"
 description: "Aplicación nativa de Android local-first construida con Kotlin Multiplatform, enfocada en la productividad mediante un sistema predictivo de prioridades, widgets con Jetpack Glance y sincronización P2P mediante Google Nearby Connections."
-lastUpdated: 2026-12-08
+lastUpdated: 2026-12-28
 icon: "/project-icons/prima-focus-icon.png"
 githubUrl: "https://github.com/AnaCataVC/prima-focus"
 websiteUrl: "https://prima-focus.ana-catalina.com"
@@ -18,6 +18,7 @@ learnings:
   - "Widgets Interactivos con Jetpack Glance: Widgets de inicio para visualizar y completar tareas prioritarias en 1 toque directo desde el launcher, con filtros de recurrencia y widget dedicado a tareas postergadas antiguas."
   - "Celebración de Tareas Antiguas y Motor Canvas: Modal de celebración con motor de confetti ligero y umbrales configurables de envejecimiento para incentivar el cierre de tareas postergadas."
   - "Disciplina de Alcance: Se dio de baja el cliente de escritorio en Java/Swing y su protocolo de sincronización LAN (servidor HTTP embebido, emparejamiento HMAC-SHA256) para enfocar el código exclusivamente en Android nativo, eliminando más de 2.400 líneas sin uso."
+  - "Verificador de Actualizaciones In-App e Icono Adaptativo (v2.3.1): Diálogo de actualizaciones desde GitHub Releases, nota de privacidad e icono pastel centrado en la zona segura adaptativa."
 websiteActionText: "Ver Página"
 product:
   tagline: "Enfócate en lo importante, una tarea a la vez"

@@ -1,7 +1,7 @@
 ---
 title: "One UI Extra Widgets"
 description: "Suite nativa de catorce widgets para pantalla de inicio y FlexWindow en Android con estética Samsung One UI, construida en Kotlin con Jetpack Glance, Jetpack Compose, efemérides astronómicas offline y telemetría 5G NR / Wi-Fi 6."
-lastUpdated: 2026-12-08
+lastUpdated: 2026-12-28
 icon: "/project-icons/one-ui-extra-widgets-icon.png"
 githubUrl: "https://github.com/AnaCataVC/one-ui-extra-widgets"
 websiteUrl: "https://one-ui-extra-widgets.ana-catalina.com"
@@ -18,6 +18,7 @@ learnings:
   - "Puente Universal de MediaSession: Sincronización en tiempo real mediante NotificationListenerService compatible con Spotify, YouTube Music, Apple Music, Samsung Music y Tidal, con selector de app musical predeterminada para Play."
   - "Telemetría 5G NR y Wi-Fi 6 sin Root: Extracción de potencia RSRP en dBm, velocidad de enlace en Mbps, banda de frecuencia y RSSI usando TelephonyManager y ConnectivityManager estándar."
   - "Localización Dinámica Bilingüe (ES/EN): Cambio instantáneo de idioma dentro de la app mediante AppCompatDelegate.setApplicationLocales y LocaleConfig para Android 14+."
+  - "Verificador de Actualizaciones y Slots FlexWindow (v0.11.0): Diálogo de actualizaciones desde GitHub Releases, icono pastel renovado y tamaños por defecto 2x2 y 4x2 para FlexWindow."
 websiteActionText: "Ver Página"
 product:
   tagline: "Widgets One UI para tu Galaxy"

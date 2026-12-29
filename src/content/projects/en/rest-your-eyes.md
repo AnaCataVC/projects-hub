@@ -1,7 +1,7 @@
 ---
 title: "Rest Your Eyes"
 description: "Native Android application designed to prevent eye strain caused by prolonged mobile device usage."
-lastUpdated: 2026-11-17
+lastUpdated: 2026-12-28
 icon: "/project-icons/rest-your-eyes-icon.png"
 githubUrl: "https://github.com/AnaCataVC/rest-your-eyes"
 websiteUrl: "https://rest-your-eyes.ana-catalina.com"
@@ -17,6 +17,7 @@ learnings:
   - "Visual Break Adherence Architecture & 180-Day Retention: Engineered StatsRepository backed by Jetpack DataStore featuring a dynamic 7-day rolling window to prevent artificial Monday morning resets and an atomic barrier against duplicate event logging."
   - "Using Foreground Services and Broadcast Receivers in Android for background monitoring."
   - "Implementing system-level overlay notifications (SYSTEM_ALERT_WINDOW) to proactively interact with the user."
+  - "In-App Update Checker & Refreshed Icon (v1.4.0): GitHub Releases update checker dialog with documented privacy note and refreshed kawaii pastel app icon."
 websiteActionText: "Visit Page"
 product:
   tagline: "Give your eyes a breather while you work"

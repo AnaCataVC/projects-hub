@@ -1,7 +1,7 @@
 ---
 title: "PR Review Panel"
 description: "Native Windows system tray application (WPF / .NET 9) that tracks GitHub pull requests waiting on your review or reply in real time."
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-28
 icon: "/project-icons/pr-review-panel-icon.png"
 githubUrl: "https://github.com/AnaCataVC/pr-review-panel"
 websiteUrl: "https://pr-review-panel.ana-catalina.com"
@@ -17,6 +17,7 @@ learnings:
   - "Multi-Account GitHub CLI Integration: Requesting the token for the configured login via `gh auth token` so tracking stays pinned even when another account is active in the terminal."
   - "High-DPI WPF Memory Discipline: Implementing the Pastel-Tech light and dark themes while intentionally omitting software drop shadows to avoid heavy per-card bitmap allocations."
   - "Automatic Hold Detection: Filtering drafts, WIP prefixes, and hold labels (`on hold`, `blocked`, `do not review`) so queues stay focused on actionable reviews."
+  - "Accent Palettes & Explicit Settings Button: Configurable accent palettes with separate custom colors for light and dark modes, keeping WPF contrast consistent."
 websiteActionText: "Visit Page"
 product:
   tagline: "Pending GitHub PRs in your tray"
@@ -39,7 +40,7 @@ product:
       text: "Shows the active @login badge in the header and lets you pin an account or filter by organization from the settings dialog."
     - icon: "Palette"
       title: "Pastel-Tech Light & Dark"
-      text: "Follows your Windows theme automatically or pins light/dark mode from the tray menu, with an optional launch-at-sign-in toggle."
+      text: "Follows your Windows theme automatically or lets you pick light/dark mode, accent palettes, and separate custom colors from the settings button."
   faq:
     - question: "Can it accidentally approve, comment on, or merge a PR?"
       answer: "No. PR Review Panel is strictly read-only: it fetches status from GitHub and lets you copy links or open PRs in your browser."

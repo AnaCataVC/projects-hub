@@ -1,7 +1,7 @@
 ---
 title: "Shopping List Helper"
 description: "100% offline-first native Android mobile application to manage recurring household purchases and plan shopping trips by store."
-lastUpdated: 2026-11-17
+lastUpdated: 2026-12-28
 icon: "/project-icons/shopping-list-helper-icon.png"
 githubUrl: "https://github.com/AnaCataVC/shopping-list-helper"
 websiteUrl: "https://shopping-list-helper.ana-catalina.com"
@@ -18,6 +18,7 @@ learnings:
   - "On-Demand Due Calculations: due dates are evaluated deterministically at UI render time (Item.isDue(now)), avoiding battery-draining WorkManager workers."
   - "Atomic Relational Operations: using Room @Transaction to atomically move items across foreign-key-restricted categories prior to deletion eliminates database integrity corruption."
   - "Resilient Compose State: form inputs use rememberSaveable to withstand configuration changes and screen rotations without heavyweight ViewModels."
+  - "In-App Update Checker & Refreshed Icon (v0.4.0): GitHub Releases update checker dialog with documented privacy note and refreshed kawaii pastel app icon."
 product:
   tagline: "Your shopping list, always ready"
   intro: "Organize recurring household purchases by store and urgency, with no accounts and no internet connection required."

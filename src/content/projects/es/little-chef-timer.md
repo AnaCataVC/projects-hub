@@ -1,7 +1,7 @@
 ---
 title: "Little Chef Timer"
 description: "Temporizador de cocina para Android, 100% offline, con alarmas exactas que suenan aunque el teléfono esté bloqueado, en modo Doze o con la app cerrada por el sistema."
-lastUpdated: 2026-11-17
+lastUpdated: 2026-12-28
 icon: "/project-icons/little-chef-timer-icon.png"
 githubUrl: "https://github.com/AnaCataVC/little-chef-timer"
 websiteUrl: "https://little-chef-timer.ana-catalina.com"
@@ -18,6 +18,7 @@ learnings:
   - "Alarmas exactas con permisos dedicados y resiliencia: Declaración de USE_EXACT_ALARM y SCHEDULE_EXACT_ALARM junto con verificación en tiempo de ejecución y fallback ante SecurityException para disparar puntualmente incluso en Doze."
   - "UI reactiva sin polling: un SharedPreferences.OnSharedPreferenceChangeListener conectado a un DisposableEffect de Compose actualiza la interfaz solo cuando cambia el estado, sin lecturas periódicas a disco."
   - "Canales de notificación por sonido: como el sonido de un canal es inmutable una vez creado, cada tono elegido genera su propio canal (alarm_<hash>), eliminando los anteriores."
+  - "Verificador de Actualizaciones In-App y Nuevo Icono (v0.2.0): Diálogo de actualizaciones desde GitHub Releases con nota de privacidad documentada e icono pastel renovado."
 product:
   tagline: "Temporizador de cocina que no olvida nada"
   intro: "Guarda tus recetas con su tiempo exacto y deja que la alarma suene puntual, aunque el teléfono esté bloqueado o la app cerrada."

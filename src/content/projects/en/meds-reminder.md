@@ -1,7 +1,7 @@
 ---
 title: "Meds Reminder"
 description: "100% offline-first native Android mobile application for medication adherence and multi-profile dosage reminders with high-precision alarms."
-lastUpdated: 2026-12-10
+lastUpdated: 2026-12-28
 icon: "/project-icons/meds-reminder-icon.png"
 githubUrl: "https://github.com/AnaCataVC/meds-reminder"
 websiteUrl: "https://meds-reminder.ana-catalina.com"
@@ -20,6 +20,7 @@ learnings:
   - "Ensuring sub-second alarm accuracy on Android 14/15/16 using AlarmManager.setAlarmClock() and USE_EXACT_ALARM under healthcare exemption guidelines."
   - "Decoupled Widget Architecture: Strict isolation of home launcher widget configuration activities (including Samsung Z Flip cover screen support) and synchronous Room DB state commit to ensure crash-free rasterized RemoteViews previews."
   - "Resolving Android 8.0+ notification channel sound immutability by dynamically generating deterministic channels keyed by custom ringtone URI hashes."
+  - "In-App Update Checker & Refreshed Icon (v1.13.0): GitHub Releases update checker dialog with documented privacy note and refreshed kawaii pastel app icon."
 websiteActionText: "Visit Page"
 product:
   tagline: "Keep your medications on track, stress-free"

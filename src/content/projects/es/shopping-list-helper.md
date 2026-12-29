@@ -1,7 +1,7 @@
 ---
 title: "Shopping List Helper"
 description: "Aplicación móvil nativa para Android (100% offline-first) para gestionar compras recurrentes del hogar y armar la lista de compras por tienda."
-lastUpdated: 2026-11-17
+lastUpdated: 2026-12-28
 icon: "/project-icons/shopping-list-helper-icon.png"
 githubUrl: "https://github.com/AnaCataVC/shopping-list-helper"
 websiteUrl: "https://shopping-list-helper.ana-catalina.com"
@@ -18,6 +18,7 @@ learnings:
   - "Cálculo Determinista sin Procesos en Segundo Plano: el estado de vencimiento se calcula en tiempo real al renderizar (Item.isDue(now)), eliminando WorkManager y optimizando batería."
   - "Transaccionalidad en Integridad Referencial: la reubicación y eliminación de categorías se ejecuta en una única @Transaction de Room, asegurando que la restricción de clave foránea (RESTRICT) jamás deje datos huérfanos."
   - "Persistencia de Formularios ante Rotación: captura de datos en diálogos con rememberSaveable, sin ViewModels adicionales."
+  - "Verificador de Actualizaciones In-App y Nuevo Icono (v0.4.0): Diálogo de actualizaciones desde GitHub Releases con nota de privacidad documentada e icono pastel renovado."
 product:
   tagline: "Tu lista de compras, siempre lista"
   intro: "Organiza las compras recurrentes del hogar por tienda y urgencia, sin cuentas ni conexión a internet."

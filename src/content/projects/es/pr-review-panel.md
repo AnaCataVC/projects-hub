@@ -1,7 +1,7 @@
 ---
 title: "PR Review Panel"
 description: "Aplicación nativa de bandeja del sistema para Windows (WPF / .NET 9) que muestra en tiempo real los Pull Requests de GitHub que esperan tu revisión o respuesta."
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-28
 icon: "/project-icons/pr-review-panel-icon.png"
 githubUrl: "https://github.com/AnaCataVC/pr-review-panel"
 websiteUrl: "https://pr-review-panel.ana-catalina.com"
@@ -17,6 +17,7 @@ learnings:
   - "Integración Multi-Cuenta con GitHub CLI: Obtención del token específico para el login configurado desde `gh auth token`, operando correctamente aunque otra cuenta esté activa en la terminal."
   - "Rendimiento Gráfico en WPF a Alto DPI: Adopción del sistema de diseño Pastel-Tech en modo claro y oscuro omitiendo sombras de tarjeta por software para evitar bitmaps pesados en memoria."
   - "Detección Automática de PRs en Pausa: Filtrado de borradores, prefijos WIP y etiquetas de retención (`on hold`, `blocked`, `do not review`) para mantener la cola enfocada en trabajo accionable."
+  - "Paletas de Acento y Botón de Ajustes Explícito: Selector de temas con colores personalizados separados para modo claro y oscuro, manteniendo legibilidad y consistencia en WPF."
 websiteActionText: "Ver Página"
 product:
   tagline: "Tus Pull Requests pendientes en tu bandeja"
@@ -39,7 +40,7 @@ product:
       text: "Muestra el usuario @login activo en la cabecera y permite fijar cuenta o filtrar por organización desde el diálogo de configuración."
     - icon: "Palette"
       title: "Pastel-Tech Claro y Oscuro"
-      text: "Sigue el tema de Windows automáticamente o permite fijar modo claro u oscuro desde el menú de bandeja, con inicio automático opcional."
+      text: "Sigue el tema de Windows automáticamente o permite fijar modo claro/oscuro, paletas de acento y colores personalizados independientes desde el botón de ajustes."
   faq:
     - question: "¿Puede aprobar o comentar Pull Requests por accidente?"
       answer: "No. PR Review Panel es estrictamente de solo lectura: consulta el estado en GitHub y te permite copiar el enlace o abrir el PR en el navegador."

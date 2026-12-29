@@ -1,7 +1,7 @@
 ---
 title: "Amiga IA"
 description: "Comprehensive ecosystem of 12 autonomous subagents, stateless guardrail hooks, and 24 portable declarative skills with selective domain pack installation and strengthened engineering invariants. 100% cross-compatible with Antigravity (Gemini), Claude Code, and OpenAI Codex."
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-28
 icon: "/project-icons/ami-icon.png"
 githubUrl: "https://github.com/AnaCataVC/amiga-ia"
 websiteUrl: "https://amiga-ia.ana-catalina.com"
@@ -19,6 +19,7 @@ learnings:
   - "Agentic vs. Passive Prompting: Transitioning to autonomous subagent profiles that reason about project goals and deploy worker threads in parallel proved dramatically more robust and scalable than monolithic prompt engineering."
   - "Tri-Ecosystem Semantic Compiler: Automated compilation pipeline transforming canonical Markdown sources into native per-pack Claude Code plugins (`amiga-ia` marketplace, including optional hooks via `amiga-ia-hooks`) and native structures for Google Antigravity (~/.gemini/config/) and OpenAI Codex (~/.agents/ and ~/.codex/)."
   - "Zero-Spawn Hook Fast-Paths & Git Concurrency (v5.15.2): Engineered zero-spawn in-memory payload inspection routes that eliminate disk I/O and Git subprocesses on tool evaluations, paired with GIT_OPTIONAL_LOCKS=0 to eradicate index.lock race conditions across concurrent agent sessions."
+  - "Icon Skill & Trigger Evals (v7.5.0): Added `ami-generate-icons` to the `ui` pack (linked from `ami-ui-builder`), trigger evaluation coverage, and updated Codex user skills path to `~/.codex/skills/`."
 websiteActionText: "Visit Page"
 product:
   tagline: "A thoughtful team of AI agents for everyday coding"
@@ -112,7 +113,7 @@ product:
 
 ### Technical Architecture & Orchestration
 
-**Amiga IA** elevates AI-assisted software engineering from linear chat prompts to an **autonomous subagent mesh of 12 specialized agents** (`ami-tech-lead`, `ami-repo-auditor`, `ami-change-validator`, etc.) supported by **24 on-demand declarative skills** (including `ami-ship-change`). Each agent operates with bounded tools, declarative skills, and explicit verification gates.
+**Amiga IA** elevates AI-assisted software engineering from linear chat prompts to an **autonomous subagent mesh of 12 specialized agents** (`ami-tech-lead`, `ami-repo-auditor`, `ami-change-validator`, etc.) supported by **25 on-demand declarative skills** (including `ami-ship-change`). Each agent operates with bounded tools, declarative skills, and explicit verification gates.
 
 *   **Universal Adapter & Multi-Engine Portability:** Stateless guardrail injection and portable skill compilation with native cross-compatibility across Antigravity (Gemini), Claude Code, and OpenAI Codex. Features an interactive CLI wizard (`amiga-ia-setup`) with modular domain pack installation and strengthened engineering invariants.
 *   **Delimited Block Protocol:** Idempotent synchronization engine that updates global rules across codebases without overwriting local configurations or leaving residual clutter.
